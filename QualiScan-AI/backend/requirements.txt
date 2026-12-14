@@ -1,0 +1,15 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+pymongo
+python-dotenv
+pillow
+numpy
+opencv-python
+ultralytics
+torch
+torchvision
+scikit-learn

@@ -1,0 +1,2 @@
+
+# QualiScan AI Pydantic schemas
